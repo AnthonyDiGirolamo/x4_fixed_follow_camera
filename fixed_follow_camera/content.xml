@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<content id="fixed_follow_camera" name="Fixed Follow Camera" description="Remove camera sway from the external ship camera mode (F2)." author="tonedawg" save="false" date="2026-08-26" sync="false">
+<content id="ws_3781899754" name="Fixed Follow Camera" version="100" description="Remove camera sway from the external ship camera mode (F2). &#10;&#10;Changes the follow camera modifiers for all ships: &#10;&#10;1. Set camera angular motion (x=pitch, y=roll, z=yaw) to 0.01. This effectively locks the camera in place when rotating the ship. &#10;&#10;2. Set camera linear motion (strafing) to original value divided by 4. This preserves a slight camera movement when strafing to give some visual feedback that the ship is moving. &#10;&#10;Source: https://github.com/AnthonyDiGirolamo/x4_fixed_follow_camera" author="tonedawg" save="false" date="2026-08-11" sync="false" lastupdate="1786485846">
   <dependency id="ego_dlc_terran" optional="true" name="Cradle of Humanity"/>
   <dependency id="ego_dlc_split" optional="true" name="Split Vendetta"/>
   <dependency id="ego_dlc_boron" optional="true" name="Kingdom End"/>
   <dependency id="ego_dlc_pirate" optional="true" name="Tides of Avarice"/>
   <dependency id="ego_dlc_timelines" optional="true" name="Timelines"/>
-  <dependency id="ego_dlc_mini_01" optional="true" name="Hyperion"/>
-  <dependency id="ego_dlc_mini_02" optional="true" name="Envoy"/>
+  <dependency id="ego_dlc_mini_01" optional="true" name="Hyperion Pack"/>
+  <dependency id="ego_dlc_mini_02" optional="true" name="Envoy Pack"/>
 </content>

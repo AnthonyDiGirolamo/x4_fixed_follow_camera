@@ -6,7 +6,7 @@ Remove camera sway from the external ship camera mode (F2).
 
 ## Workshop
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3433212587
+https://steamcommunity.com/sharedfiles/filedetails/?id=3781899754
 
 ## Manual Installation
 

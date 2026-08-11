@@ -19,4 +19,8 @@ $UPDATE_GAWK \
 
 printf '</diff>\n' >> $OUTPUT_FILE
 
+cd $PROJECT_ROOT
+
+cat _start_camerasettings.xml _end_camerasettings.xml > $PROJECT_ROOT/fixed_follow_camera/libraries/camerasettings.xml
+
 

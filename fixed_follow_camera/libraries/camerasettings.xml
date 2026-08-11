@@ -1,0 +1,647 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diff>
+
+<!--
+Set the following for all ships:
+1. angular motion (x=pitch, y=roll, z=yaw) to 0.01.
+   This effectively locks the camera in place when rotating the ship.
+
+2. linear motion (strafing) to original value divided by 4.
+   This preserves a slight camera movement when strafing to give some
+   visual feedback that the ship is moving.
+-->
+
+<replace sel="//camerasettings/follow/default">
+  <default camspeed="70" camacc="70" shipspeedcap="0.2">
+    <linear x="-0.125" y="-0.125" z="-0.125"/>
+    <angular x="0.01" y="0.01" z="0.01"/>
+  </default>
+  <!-- Original:  -->
+  <!-- <default camspeed="40" camacc="40" shipspeedcap="0.45"> -->
+  <!--   <linear x="-0.5" y="-0.5" z="-0.5"/> -->
+  <!--   <angular x="0.3" y="0.125" z="0.3"/> -->
+  <!-- </default> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xs']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xs']/linear">
+  <linear x="-0.125" y="-0.175" z="-0.2"/>
+  <!-- Original: <linear x="-0.5" y="-0.7" z="-0.8"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_s']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_s']/linear">
+  <linear x="-0.125" y="-0.175" z="-0.2"/>
+  <!-- Original: <linear x="-0.5" y="-0.7" z="-0.8"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_m']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_m']/linear">
+  <linear x="-0.1875" y="-0.125" z="-0.125"/>
+  <!-- Original: <linear x="-0.75" y="-0.5" z="-0.5"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_l']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_l']/linear">
+  <linear x="-0.125" y="-0.125" z="-0.1"/>
+  <!-- Original: <linear x="-0.5" y="-0.5" z="-0.4"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xl']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xl']/linear">
+  <linear x="-0.125" y="-0.125" z="-0.1"/>
+  <!-- Original: <linear x="-0.5" y="-0.5" z="-0.4"/> -->
+</replace>
+
+
+<!-- ego_dlc_mini_01 -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_expeditionary_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_expeditionary_01']/linear">
+  <linear x="-0.125" y="-0.225" z="-0.2"/>
+  <!-- <linear x="-0.5" y="-0.9" z="-0.8"/> -->
+</replace>
+
+<!-- ego_dlc_mini_02 -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_corvette_01']/linear">
+  <linear x="-0.125" y="-0.125" z="-0.125"/>
+  <!-- <linear x="-0.5" y="-0.5" z="-0.5"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_corvette_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_corvette_02']/linear">
+  <linear x="-0.175" y="-0.2" z="-0.125"/>
+  <!-- <linear x="-0.7" y="-0.8" z="-0.5"/> -->
+</replace>
+
+<!-- base game -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_fighter_04']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+  <!-- <linear x="-0.5" y="-0.7" z="-0.8"/> -->
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_fighter_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_trans_container_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_trans_container_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xs_spacesuit_01_a']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_miner_liquid_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_xs_spacesuit_01_a']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_m_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_destroyer_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tfm_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_tugboat_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_xs_spacesuit_01_a']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_frigate_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_l_miner_solid_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_heavyfighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_m_miner_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_kha_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_m_bomber_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_scout_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_frigate_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xl_carrier_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_frigate_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_destroyer_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xl_resupplier_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_xs_spacesuit_01_a']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_bomber_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_bomber_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_m_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_trans_container_05']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_trans_container_04']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_trans_container_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_xl_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_arg_xl_carrier_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_destroyer_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_par_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_l_terraformer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_kha_m_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_kha_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='landmarks_kha_weaponplatform_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_trans_container_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_trans_container_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tel_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+<!-- ego_dlc_boron -->
+
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_scout_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_l_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_xs_spacesuit_01_a']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_gunboat_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_m_corvette_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_bor_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+<!-- ego_dlc_pirate -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_l_scrapper_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_l_scavenger_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_gen_m_yacht_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_xl_battleship_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_pir_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+<!-- ego_dlc_split -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_heavyfighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_m_frigate_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_spl_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+<!-- ego_dlc_terran -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_yak_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_atf_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_fighter_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_fighter_03']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_fighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_atf_xl_battleship_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_xl_builder_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_scout_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_scout_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_xl_resupplier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_heavyfighter_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_yak_m_corvette_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_gunboat_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_research_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_trans_container_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_m_frigate_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_miner_liquid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_destroyer_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_xl_carrier_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_miner_solid_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+<!-- ego_dlc_timelines -->
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_fighter_04']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_xen_xl_mothership_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_l_flagship_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_ter_s_xperimental_01']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/templates/template[@id='ship_tfm_xl_carrier_02']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+
+</diff>

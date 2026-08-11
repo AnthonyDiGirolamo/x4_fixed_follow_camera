@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diff>
+
+<!--
+Set the following for all ships:
+1. angular motion (x=pitch, y=roll, z=yaw) to 0.01.
+   This effectively locks the camera in place when rotating the ship.
+
+2. linear motion (strafing) to original value divided by 4.
+   This preserves a slight camera movement when strafing to give some
+   visual feedback that the ship is moving.
+-->
+
+<replace sel="//camerasettings/follow/default">
+  <default camspeed="70" camacc="70" shipspeedcap="0.2">
+    <linear x="-0.125" y="-0.125" z="-0.125"/>
+    <angular x="0.01" y="0.01" z="0.01"/>
+  </default>
+  <!-- Original:  -->
+  <!-- <default camspeed="40" camacc="40" shipspeedcap="0.45"> -->
+  <!--   <linear x="-0.5" y="-0.5" z="-0.5"/> -->
+  <!--   <angular x="0.3" y="0.125" z="0.3"/> -->
+  <!-- </default> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xs']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xs']/linear">
+  <linear x="-0.125" y="-0.175" z="-0.2"/>
+  <!-- Original: <linear x="-0.5" y="-0.7" z="-0.8"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_s']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_s']/linear">
+  <linear x="-0.125" y="-0.175" z="-0.2"/>
+  <!-- Original: <linear x="-0.5" y="-0.7" z="-0.8"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_m']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_m']/linear">
+  <linear x="-0.1875" y="-0.125" z="-0.125"/>
+  <!-- Original: <linear x="-0.75" y="-0.5" z="-0.5"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_l']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_l']/linear">
+  <linear x="-0.125" y="-0.125" z="-0.1"/>
+  <!-- Original: <linear x="-0.5" y="-0.5" z="-0.4"/> -->
+</replace>
+
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xl']/angular">
+  <angular x="0.01" y="0.01" z="0.01"/>
+</replace>
+<replace sel="/camerasettings/follow/classes/class[@id='ship_xl']/linear">
+  <linear x="-0.125" y="-0.125" z="-0.1"/>
+  <!-- Original: <linear x="-0.5" y="-0.5" z="-0.4"/> -->
+</replace>

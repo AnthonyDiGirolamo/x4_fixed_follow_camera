@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="fixed_follow_camera" name="Fixed Follow Camera" description="Remove camera sway from the external ship camera mode (F2)." author="tonedawg" save="false" date="2026-08-26" sync="false">
+  <dependency id="ego_dlc_terran" optional="true" name="Cradle of Humanity"/>
+  <dependency id="ego_dlc_split" optional="true" name="Split Vendetta"/>
+  <dependency id="ego_dlc_boron" optional="true" name="Kingdom End"/>
+  <dependency id="ego_dlc_pirate" optional="true" name="Tides of Avarice"/>
+  <dependency id="ego_dlc_timelines" optional="true" name="Timelines"/>
+  <dependency id="ego_dlc_mini_01" optional="true" name="Hyperion"/>
+  <dependency id="ego_dlc_mini_02" optional="true" name="Envoy"/>
+</content>
